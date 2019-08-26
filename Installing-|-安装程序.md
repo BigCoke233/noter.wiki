@@ -1,4 +1,4 @@
-> 若要查看中文文档，请点击[这里](https://github.com/BigCoke233/noter/wiki/%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F#%E8%8E%B7%E5%8F%96%E6%BA%90%E6%96%87%E4%BB%B6)
+> 若要查看中文文档，请点击[这里](https://github.com/BigCoke233/noter/wiki/Installing-%7C-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F#%E8%8E%B7%E5%8F%96%E6%BA%90%E6%96%87%E4%BB%B6)
 # Get Noter
 You can download the repository or use command-line to get the files.
 ```git
