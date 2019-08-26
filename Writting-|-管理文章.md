@@ -1,3 +1,4 @@
+> 若要查看中文文档，请点击[这里](https://github.com/BigCoke233/noter/wiki/Writting-%7C-%E7%AE%A1%E7%90%86%E6%96%87%E7%AB%A0#%E8%BF%9B%E5%85%A5%E4%BB%93%E5%BA%93)
 # Visiting the repository
 Remember the repository you've just set for the `repo`? Then go to the repository and get ready for writting.
 
@@ -11,6 +12,7 @@ If you don't like a article, just close it in the issues. Then you won't see it 
 
 ---
 
+> The following is in Chinese. [Back to the English doc.](https://github.com/BigCoke233/noter/wiki/Writting-%7C-%E7%AE%A1%E7%90%86%E6%96%87%E7%AB%A0#visiting-the-repository)
 # 进入仓库
 还记得刚才在[安装程序](https://github.com/BigCoke233/noter/wiki/%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F)这一页里指定的文章储存库吗（就是 repo 设置项里的内容），现在进入这个仓库。
 
