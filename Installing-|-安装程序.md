@@ -84,6 +84,7 @@ Now, you've installed Noter and finished the options of it.
 
 ---
 
+> The following is in Chinese. [Back to the English doc](https://github.com/BigCoke233/noter/wiki/Installing-%7C-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F#get-noter)
 # 获取源文件
 你可以直接下载仓库，或者使用命令行克隆仓库。
 ```git
