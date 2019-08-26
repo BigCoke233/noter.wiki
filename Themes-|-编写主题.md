@@ -105,13 +105,13 @@ They will output in `<!-- theme_header_css -->` and `<!-- theme_header_js -->`.
 
 ### Header & Footer
 These two varriables is used for keeping the content of header and footer.
-```
+```javascript
 var header_content = 'Header Content';
 var footer_info = 'Footer Content';
 ```
 
 They shows here.
-```
+```html
 <body>
   <!-- Header  -->
   <header id="header-content"><!-- header_content  --></header>
@@ -122,8 +122,116 @@ They shows here.
 </body>
 ```
 
-## Post list and post content
-`var listTpl_content` keeps the structure of post list.
+### Post list and post content
+`var listTpl_content` keeps the structure of post list. Let's have break the text string and have a look.
+```
+{{#posts}}
+<div class="mdui-col-sm-6">
+  <div class="mdui-card post-item mdui-hoverable">
+    <div class="mdui-card-content">
+      <div class="mdui-card-primary post-title">
+        <div class="mdui-card-primary-title"><a href="#post/{{number}}">{{title}}</a></div>
+        <div class="mdui-card-primary-subtitle"><a href="{{user.html_url}}">{{user.login}}</a> | 
+        <span class="datetime">{{formatTime(created_at)}}</span>
+      </div>
+    </div>
+    <div class="mdui-card-content post-excerpt">{{{markdown2HTML(body)}}}</div>
+    <div class="mdui-card-actions">
+      <a href="#post/{{number}}" class="mdui-float-right mdui-btn mdui-ripple">Read more</a>
+    </div>
+  </div>
+  </div>
+</div>
+{{/posts}}
+
+{{#prev}}<a href="#p{{page-1}}" class="prev">Previous</a>{{/prev}}
+{{#next}}<a href="#p{{page+1}}" class="next">Next</a>{{/next}}
+```
+
+Between `{{#posts}}` and `{{#posts}}`, there's the structure of the post list. And you can see many varriables like `{{number}}` in it. You can use them when you write.
+- `{{number}}`: The only ID of article，#post/{{number}} is the path(permalink) of the article。
+- `{{user.login}}`: The name(GitHub account name) of the author.
+- `{{user.html_url}}`: The GitHub personal page of the author.
+- `{{formatTime(created_at)}}`: The creating date of the article.
+- `{{{markdown2HTML(body)}}`: The content of the article (in HTML).
+- `{{page-1}}`和`{{page+1}}`: The ID of the previous page and the next page，`#p{{page-1}}` and `#p{{page+1}}` are the path(permalink) of these pages.
+
+`var detailTpl_content` is used for keeping the structure of post content. Like `var listTpl_content`, you must start it with `{{#posts}}` and end it with `{{#posts}}`. And the varriables above is still workable in `var detailTpl_content`.
+
+The post list and post content would output in the place of `<!-- Posts Output -->`.
+```html
+<!-- Header  -->
+<header id="header-content"><!-- ... ---></header>
+<!-- Main(Posts) -->
+<div id="container"><div id="container-inner">
+  <!-- Posts Output -->
+</div></div>
+```
+
+### Loading Animation
+Before Noter finish requesting data from GitHub API and show it in the page, it'll show an animation to let users know the page is still loading.
+```javascript
+var loading_animation = '';
+```
+Write HTML in this varriable, and you'd better use CSS to do the animation instead of JavaScript.
+
+## Functions
+These functions are necessary even if you don't need to use them. You must write them into the `theme.js`.
+```javascript
+var afterLoading = function() {
+    //after finishing loading pages
+    //after loding animation
+};
+var afterPost = function() {
+    //after finishing loading the post content page
+}
+var beforePost = function() {
+    //before finishing loading the post content page
+}
+/* load options */
+var loadOptions = function() {
+    //load the options
+    $('.banner-title').text(_config['blog_name']);
+    $('.banner-des').text(_config['blog_des']);
+    $('.footer-name').text(_config['blog_name']);
+    $('.nav-title').text(theme_config['nav_title']);
+}
+```
+
+## Nest
+You just need to copy and paste.
+```
+/**
+ *  Include
+ */
+//js
+$("#header-js").prepend(theme_header_js);
+//css
+$("#header-css").append(theme_header_css);
+//header
+$("#header-content").html(header_content);
+//post list
+$("#listTpl").html(listTpl_content);
+//post content
+$("#detailTpl").html(detailTpl_content);
+//footer
+$("#footer-info").html(footer_info);
+//loading animation
+$("#loader").html(loading_animation);
+```
+
+# ID list
+You've just finished making your theme. If you want more function, the following list may help you.
+
+- #header-css：where `var header_css` output.
+- #header-js：where `var header_js` output.
+- #header-content：Header, follwing the `<body>`.
+- #container：Where post list, post content and loading animation output.
+- #comment：Where Gitalk output.
+- #footer-info：Footer.
+- #listTpl：The script tag to set the structure of post list
+- #detailTpl：The script tag to set the structure of post content
+
 
 ---
 
