@@ -1,3 +1,4 @@
+> 若要查看中文文档，请点击[这里](https://github.com/BigCoke233/noter/wiki/Themes-%7C-%E7%BC%96%E5%86%99%E4%B8%BB%E9%A2%98#%E6%96%87%E4%BB%B6%E7%BB%93%E6%9E%84)
 > You'll learn how to make a theme for Noter in this page. If you can't program in JavaScript and know little about Fron-end. You'd better not continue to read.
 
 # File Structure
@@ -234,7 +235,7 @@ You've just finished making your theme. If you want more function, the following
 
 
 ---
-
+> The following is in Chinese. [Back to the English doc.](https://github.com/BigCoke233/noter/wiki/Themes-%7C-%E7%BC%96%E5%86%99%E4%B8%BB%E9%A2%98#%E6%96%87%E4%BB%B6%E7%BB%93%E6%9E%84)
 > 如果你对前端（HTML+CSS+JavaScript）不了解，建议你先去学习再尝试编写主题。
 # 文件结构
 打开 Default 主题，你会看到这样的目录结构。
