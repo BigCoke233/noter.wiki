@@ -11,14 +11,14 @@ img
 config.js
 theme.js
 ```
-Among theme, the `config.js` and `theme.js` is **necessary**.
+Among them, the `config.js` and `theme.js` are **necessary**.
 - `config.js`: The settings of the theme.
 - `theme.js`: The script to nest.
 
 # Config.js
 The `<script>` tag of `config.js` is alway in front of the one of `theme.js`.  
 View the `config.js` of Default theme, you'll see a js object in it like the one in `config.js` of Noter.
-``javascript
+```javascript
 var theme_config = {
     //Navigation Title
     nav_title: 'Eltrac\'s Note'
